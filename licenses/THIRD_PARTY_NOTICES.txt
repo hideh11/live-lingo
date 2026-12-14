@@ -1,0 +1,32 @@
+LiveLingo third-party notices
+
+sherpa-onnx 1.12.20 — k2-fsa / Xiaomi contributors. Apache-2.0.
+https://github.com/k2-fsa/sherpa-onnx
+The included AAR also contains ONNX Runtime (Microsoft, MIT).
+https://github.com/microsoft/onnxruntime
+
+Whisper Tiny/Base — OpenAI, MIT. ONNX conversion supplied by csukuangfj.
+https://github.com/openai/whisper
+https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny
+https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base
+
+Silero VAD — Silero Team, MIT.
+https://github.com/snakers4/silero-vad
+
+Pyannote segmentation 3.0 — pyannote contributors, MIT; ONNX conversion supplied by sherpa-onnx.
+https://huggingface.co/pyannote/segmentation-3.0
+
+TitaNet-S — NVIDIA NeMo. The NVIDIA model card specifies the NeMo Toolkit license (Apache-2.0).
+https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/titanet_small
+https://github.com/NVIDIA-NeMo/Speech
+
+Google ML Kit on-device translation and language identification — Google LLC, governed by Google's SDK terms.
+Translation is powered by Google Translate. No affiliation or endorsement is implied.
+https://developers.google.com/ml-kit/terms
+https://developers.google.com/ml-kit/language/translation/translation-terms
+Google wordmark asset: https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_74x24dp.png
+Google branding is excluded from the app source license and remains subject to Google's brand guidelines.
+
+Kotlin standard library — JetBrains, Apache-2.0.
+Gradle wrapper — Gradle contributors, Apache-2.0.
+JUnit — JUnit contributors, EPL-1.0 (test dependency only).
