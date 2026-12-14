@@ -1,5 +1,7 @@
 # LiveLingo
 
+[APK 바로 다운로드](https://github.com/hideh11/live-lingo/releases/download/v1.0.0/LiveLingo-1.0.0.apk) · [소스 ZIP](https://github.com/hideh11/live-lingo/releases/download/v1.0.0/LiveLingo-1.0.0-source.zip) · [최신 릴리스](https://github.com/hideh11/live-lingo/releases/latest)
+
 Android 휴대폰·태블릿에서 재생 중인 방송·게임 오디오를 인식하고 한국어 번역 자막을 다른 앱 위에 표시합니다. API 키나 유료 번역 서버가 필요하지 않습니다.
 
 ## 설치 및 사용
